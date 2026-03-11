@@ -1,0 +1,23 @@
+{
+  "name": "tokenfurnace",
+  "version": "0.1.0",
+  "description": "Feed it an idea. Burn tokens. Code comes out.",
+  "type": "module",
+  "bin": {
+    "tokenfurnace": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "furnace": "tsx src/cli.ts run"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
